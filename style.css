@@ -1,0 +1,2570 @@
+body {
+  background: #0c30ff;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  perspective: 800px;
+  font-family: "Anton", sans-serif;
+  font-size: 100px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+#table {
+  transform-style: preserve-3d;
+  -webkit-animation: cameraVertical 12000ms cubic-bezier(0.545, 0.08, 0.52, 0.975) infinite alternate;
+          animation: cameraVertical 12000ms cubic-bezier(0.545, 0.08, 0.52, 0.975) infinite alternate;
+}
+#table .camera {
+  transform-style: preserve-3d;
+  -webkit-animation: cameraHorizontal 20000ms linear infinite;
+          animation: cameraHorizontal 20000ms linear infinite;
+}
+#table .copy {
+  position: absolute;
+  white-space: nowrap;
+  transform-origin: 50% 100%;
+  transform: translateX(-50%) translateY(-250px) rotateX(-50deg);
+}
+#table .dishes {
+  transform-style: preserve-3d;
+  transform: translate(-100px, -100px);
+}
+#table .dishes .dish {
+  transform-style: preserve-3d;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  height: 200px;
+  background: #fff;
+  border-radius: 100%;
+  box-sizing: border-box;
+  transform: translateX(1500px) translateY(400px);
+}
+#table .dishes .dish::before {
+  display: block;
+  content: "";
+  width: 150px;
+  height: 150px;
+  background: #eee;
+  border-radius: 100%;
+}
+#table .dishes .dish::after {
+  position: absolute;
+  display: block;
+  content: "";
+  width: 200px;
+  height: 200px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 100%;
+  transform: translateZ(-10px);
+}
+#table .dishes .dish:nth-child(1) {
+  -webkit-animation: dishSlide 10000ms -3000ms linear infinite;
+          animation: dishSlide 10000ms -3000ms linear infinite;
+}
+#table .dishes .dish:nth-child(2) {
+  -webkit-animation: dishSlide 10000ms -2000ms linear infinite;
+          animation: dishSlide 10000ms -2000ms linear infinite;
+}
+#table .dishes .dish:nth-child(3) {
+  -webkit-animation: dishSlide 10000ms -1000ms linear infinite;
+          animation: dishSlide 10000ms -1000ms linear infinite;
+}
+#table .dishes .dish:nth-child(4) {
+  -webkit-animation: dishSlide 10000ms 0ms linear infinite;
+          animation: dishSlide 10000ms 0ms linear infinite;
+}
+#table .dishes .dish:nth-child(5) {
+  -webkit-animation: dishSlide 10000ms 1000ms linear infinite;
+          animation: dishSlide 10000ms 1000ms linear infinite;
+}
+#table .dishes .dish:nth-child(6) {
+  -webkit-animation: dishSlide 10000ms 2000ms linear infinite;
+          animation: dishSlide 10000ms 2000ms linear infinite;
+}
+#table .dishes .dish:nth-child(7) {
+  -webkit-animation: dishSlide 10000ms 3000ms linear infinite;
+          animation: dishSlide 10000ms 3000ms linear infinite;
+}
+#table .dishes .dish:nth-child(8) {
+  -webkit-animation: dishSlide 10000ms 4000ms linear infinite;
+          animation: dishSlide 10000ms 4000ms linear infinite;
+}
+#table .dishes .dish:nth-child(9) {
+  -webkit-animation: dishSlide 10000ms 5000ms linear infinite;
+          animation: dishSlide 10000ms 5000ms linear infinite;
+}
+#table .dishes .dish:nth-child(10) {
+  -webkit-animation: dishSlide 10000ms 6000ms linear infinite;
+          animation: dishSlide 10000ms 6000ms linear infinite;
+}
+#table .cakes {
+  transform-style: preserve-3d;
+  transform: translate(-25px, -25px);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(1) {
+  -webkit-animation: cakeSlide 10000ms -3000ms linear infinite;
+          animation: cakeSlide 10000ms -3000ms linear infinite;
+}
+#table .cakes .cake:nth-child(1) .fork {
+  -webkit-animation: sting1 10000ms -3000ms linear infinite;
+          animation: sting1 10000ms -3000ms linear infinite;
+}
+@-webkit-keyframes sting1 {
+  0% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(5px);
+  }
+}
+@keyframes sting1 {
+  0% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-67deg) rotateY(168deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(1) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #99ccc9;
+  transform-style: preserve-3d;
+  transform: translateZ(32px);
+}
+#table .cakes .cake:nth-child(1) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #7baeab;
+  transform: translateZ(-32px);
+}
+#table .cakes .cake:nth-child(1) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 32px;
+  background: #8fc2bf;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 100%;
+  background: #85b8b5;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 32px;
+  background: #8fc2bf;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 100%;
+  background: #85b8b5;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #8e7ef8;
+  transform-style: preserve-3d;
+  transform: translateZ(29px);
+}
+#table .cakes .cake:nth-child(1) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #7060da;
+  transform: translateZ(-29px);
+}
+#table .cakes .cake:nth-child(1) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 29px;
+  background: #8474ee;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 29px;
+  height: 100%;
+  background: #7a6ae4;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 29px;
+  background: #8474ee;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 29px;
+  height: 100%;
+  background: #7a6ae4;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #ab9cdf;
+  transform-style: preserve-3d;
+  transform: translateZ(11px);
+}
+#table .cakes .cake:nth-child(1) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #8d7ec1;
+  transform: translateZ(-11px);
+}
+#table .cakes .cake:nth-child(1) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 11px;
+  background: #a192d5;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 100%;
+  background: #9788cb;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 11px;
+  background: #a192d5;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(1) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 100%;
+  background: #9788cb;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(2) {
+  -webkit-animation: cakeSlide 10000ms -2000ms linear infinite;
+          animation: cakeSlide 10000ms -2000ms linear infinite;
+}
+#table .cakes .cake:nth-child(2) .fork {
+  -webkit-animation: sting2 10000ms -2000ms linear infinite;
+          animation: sting2 10000ms -2000ms linear infinite;
+}
+@-webkit-keyframes sting2 {
+  0% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(5px);
+  }
+}
+@keyframes sting2 {
+  0% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-106deg) rotateY(172deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(2) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #668368;
+  transform-style: preserve-3d;
+  transform: translateZ(17px);
+}
+#table .cakes .cake:nth-child(2) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #48654a;
+  transform: translateZ(-17px);
+}
+#table .cakes .cake:nth-child(2) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 17px;
+  background: #5c795e;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 100%;
+  background: #526f54;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 17px;
+  background: #5c795e;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 100%;
+  background: #526f54;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #71e5ce;
+  transform-style: preserve-3d;
+  transform: translateZ(11px);
+}
+#table .cakes .cake:nth-child(2) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #53c7b0;
+  transform: translateZ(-11px);
+}
+#table .cakes .cake:nth-child(2) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 11px;
+  background: #67dbc4;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 100%;
+  background: #5dd1ba;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 11px;
+  background: #67dbc4;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 100%;
+  background: #5dd1ba;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #9b8ea1;
+  transform-style: preserve-3d;
+  transform: translateZ(28px);
+}
+#table .cakes .cake:nth-child(2) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #7d7083;
+  transform: translateZ(-28px);
+}
+#table .cakes .cake:nth-child(2) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 28px;
+  background: #918497;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 100%;
+  background: #877a8d;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 28px;
+  background: #918497;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(2) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 28px;
+  height: 100%;
+  background: #877a8d;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(3) {
+  -webkit-animation: cakeSlide 10000ms -1000ms linear infinite;
+          animation: cakeSlide 10000ms -1000ms linear infinite;
+}
+#table .cakes .cake:nth-child(3) .fork {
+  -webkit-animation: sting3 10000ms -1000ms linear infinite;
+          animation: sting3 10000ms -1000ms linear infinite;
+}
+@-webkit-keyframes sting3 {
+  0% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(5px);
+  }
+}
+@keyframes sting3 {
+  0% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-121deg) rotateY(269deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(3) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #8d8386;
+  transform-style: preserve-3d;
+  transform: translateZ(5px);
+}
+#table .cakes .cake:nth-child(3) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #6f6568;
+  transform: translateZ(-5px);
+}
+#table .cakes .cake:nth-child(3) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #83797c;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #796f72;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #83797c;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #796f72;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #bc69cb;
+  transform-style: preserve-3d;
+  transform: translateZ(20px);
+}
+#table .cakes .cake:nth-child(3) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #9e4bad;
+  transform: translateZ(-20px);
+}
+#table .cakes .cake:nth-child(3) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 20px;
+  background: #b25fc1;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 100%;
+  background: #a855b7;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 20px;
+  background: #b25fc1;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 100%;
+  background: #a855b7;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #f8a8f0;
+  transform-style: preserve-3d;
+  transform: translateZ(12px);
+}
+#table .cakes .cake:nth-child(3) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #da8ad2;
+  transform: translateZ(-12px);
+}
+#table .cakes .cake:nth-child(3) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 12px;
+  background: #ee9ee6;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 100%;
+  background: #e494dc;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 12px;
+  background: #ee9ee6;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(3) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 100%;
+  background: #e494dc;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(4) {
+  -webkit-animation: cakeSlide 10000ms 0ms linear infinite;
+          animation: cakeSlide 10000ms 0ms linear infinite;
+}
+#table .cakes .cake:nth-child(4) .fork {
+  -webkit-animation: sting4 10000ms 0ms linear infinite;
+          animation: sting4 10000ms 0ms linear infinite;
+}
+@-webkit-keyframes sting4 {
+  0% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(5px);
+  }
+}
+@keyframes sting4 {
+  0% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-91deg) rotateY(286deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(4) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #6c83e8;
+  transform-style: preserve-3d;
+  transform: translateZ(14px);
+}
+#table .cakes .cake:nth-child(4) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #4e65ca;
+  transform: translateZ(-14px);
+}
+#table .cakes .cake:nth-child(4) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 14px;
+  background: #6279de;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 100%;
+  background: #586fd4;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 14px;
+  background: #6279de;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 100%;
+  background: #586fd4;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #788967;
+  transform-style: preserve-3d;
+  transform: translateZ(4px);
+}
+#table .cakes .cake:nth-child(4) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #5a6b49;
+  transform: translateZ(-4px);
+}
+#table .cakes .cake:nth-child(4) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #6e7f5d;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: #647553;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #6e7f5d;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: #647553;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #f167ea;
+  transform-style: preserve-3d;
+  transform: translateZ(17px);
+}
+#table .cakes .cake:nth-child(4) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #d349cc;
+  transform: translateZ(-17px);
+}
+#table .cakes .cake:nth-child(4) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 17px;
+  background: #e75de0;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 100%;
+  background: #dd53d6;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 17px;
+  background: #e75de0;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(4) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 100%;
+  background: #dd53d6;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(5) {
+  -webkit-animation: cakeSlide 10000ms 1000ms linear infinite;
+          animation: cakeSlide 10000ms 1000ms linear infinite;
+}
+#table .cakes .cake:nth-child(5) .fork {
+  -webkit-animation: sting5 10000ms 1000ms linear infinite;
+          animation: sting5 10000ms 1000ms linear infinite;
+}
+@-webkit-keyframes sting5 {
+  0% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(5px);
+  }
+}
+@keyframes sting5 {
+  0% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-92deg) rotateY(236deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(5) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #6f99e1;
+  transform-style: preserve-3d;
+  transform: translateZ(8px);
+}
+#table .cakes .cake:nth-child(5) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #517bc3;
+  transform: translateZ(-8px);
+}
+#table .cakes .cake:nth-child(5) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background: #658fd7;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 100%;
+  background: #5b85cd;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background: #658fd7;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 100%;
+  background: #5b85cd;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #6b777e;
+  transform-style: preserve-3d;
+  transform: translateZ(8px);
+}
+#table .cakes .cake:nth-child(5) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #4d5960;
+  transform: translateZ(-8px);
+}
+#table .cakes .cake:nth-child(5) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background: #616d74;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 100%;
+  background: #57636a;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 8px;
+  background: #616d74;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 8px;
+  height: 100%;
+  background: #57636a;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #d1b889;
+  transform-style: preserve-3d;
+  transform: translateZ(4px);
+}
+#table .cakes .cake:nth-child(5) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #b39a6b;
+  transform: translateZ(-4px);
+}
+#table .cakes .cake:nth-child(5) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #c7ae7f;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: #bda475;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 4px;
+  background: #c7ae7f;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(5) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 4px;
+  height: 100%;
+  background: #bda475;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(6) {
+  -webkit-animation: cakeSlide 10000ms 2000ms linear infinite;
+          animation: cakeSlide 10000ms 2000ms linear infinite;
+}
+#table .cakes .cake:nth-child(6) .fork {
+  -webkit-animation: sting6 10000ms 2000ms linear infinite;
+          animation: sting6 10000ms 2000ms linear infinite;
+}
+@-webkit-keyframes sting6 {
+  0% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(5px);
+  }
+}
+@keyframes sting6 {
+  0% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-77deg) rotateY(53deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(6) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #bab2f0;
+  transform-style: preserve-3d;
+  transform: translateZ(5px);
+}
+#table .cakes .cake:nth-child(6) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #9c94d2;
+  transform: translateZ(-5px);
+}
+#table .cakes .cake:nth-child(6) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #b0a8e6;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #a69edc;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #b0a8e6;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #a69edc;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #a08b70;
+  transform-style: preserve-3d;
+  transform: translateZ(19px);
+}
+#table .cakes .cake:nth-child(6) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #826d52;
+  transform: translateZ(-19px);
+}
+#table .cakes .cake:nth-child(6) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 19px;
+  background: #968166;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 19px;
+  height: 100%;
+  background: #8c775c;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 19px;
+  background: #968166;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 19px;
+  height: 100%;
+  background: #8c775c;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #68aad3;
+  transform-style: preserve-3d;
+  transform: translateZ(12px);
+}
+#table .cakes .cake:nth-child(6) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #4a8cb5;
+  transform: translateZ(-12px);
+}
+#table .cakes .cake:nth-child(6) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 12px;
+  background: #5ea0c9;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 100%;
+  background: #5496bf;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 12px;
+  background: #5ea0c9;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(6) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 100%;
+  background: #5496bf;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(7) {
+  -webkit-animation: cakeSlide 10000ms 3000ms linear infinite;
+          animation: cakeSlide 10000ms 3000ms linear infinite;
+}
+#table .cakes .cake:nth-child(7) .fork {
+  -webkit-animation: sting7 10000ms 3000ms linear infinite;
+          animation: sting7 10000ms 3000ms linear infinite;
+}
+@-webkit-keyframes sting7 {
+  0% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(5px);
+  }
+}
+@keyframes sting7 {
+  0% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-113deg) rotateY(331deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(7) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #9de8b5;
+  transform-style: preserve-3d;
+  transform: translateZ(32px);
+}
+#table .cakes .cake:nth-child(7) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #7fca97;
+  transform: translateZ(-32px);
+}
+#table .cakes .cake:nth-child(7) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 32px;
+  background: #93deab;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 100%;
+  background: #89d4a1;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 32px;
+  background: #93deab;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 32px;
+  height: 100%;
+  background: #89d4a1;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #a8cff6;
+  transform-style: preserve-3d;
+  transform: translateZ(30px);
+}
+#table .cakes .cake:nth-child(7) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #8ab1d8;
+  transform: translateZ(-30px);
+}
+#table .cakes .cake:nth-child(7) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 30px;
+  background: #9ec5ec;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 100%;
+  background: #94bbe2;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 30px;
+  background: #9ec5ec;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 30px;
+  height: 100%;
+  background: #94bbe2;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #7a8fc9;
+  transform-style: preserve-3d;
+  transform: translateZ(20px);
+}
+#table .cakes .cake:nth-child(7) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #5c71ab;
+  transform: translateZ(-20px);
+}
+#table .cakes .cake:nth-child(7) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 20px;
+  background: #7085bf;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 100%;
+  background: #667bb5;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 20px;
+  background: #7085bf;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(7) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 20px;
+  height: 100%;
+  background: #667bb5;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(8) {
+  -webkit-animation: cakeSlide 10000ms 4000ms linear infinite;
+          animation: cakeSlide 10000ms 4000ms linear infinite;
+}
+#table .cakes .cake:nth-child(8) .fork {
+  -webkit-animation: sting8 10000ms 4000ms linear infinite;
+          animation: sting8 10000ms 4000ms linear infinite;
+}
+@-webkit-keyframes sting8 {
+  0% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(5px);
+  }
+}
+@keyframes sting8 {
+  0% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-83deg) rotateY(124deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(8) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #bfe278;
+  transform-style: preserve-3d;
+  transform: translateZ(5px);
+}
+#table .cakes .cake:nth-child(8) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #a1c45a;
+  transform: translateZ(-5px);
+}
+#table .cakes .cake:nth-child(8) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #b5d86e;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #abce64;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #b5d86e;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #abce64;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #a3d9fa;
+  transform-style: preserve-3d;
+  transform: translateZ(16px);
+}
+#table .cakes .cake:nth-child(8) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #85bbdc;
+  transform: translateZ(-16px);
+}
+#table .cakes .cake:nth-child(8) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 16px;
+  background: #99cff0;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 100%;
+  background: #8fc5e6;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 16px;
+  background: #99cff0;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 100%;
+  background: #8fc5e6;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #708de0;
+  transform-style: preserve-3d;
+  transform: translateZ(6px);
+}
+#table .cakes .cake:nth-child(8) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #526fc2;
+  transform: translateZ(-6px);
+}
+#table .cakes .cake:nth-child(8) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  background: #6683d6;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 100%;
+  background: #5c79cc;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  background: #6683d6;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(8) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 100%;
+  background: #5c79cc;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(9) {
+  -webkit-animation: cakeSlide 10000ms 5000ms linear infinite;
+          animation: cakeSlide 10000ms 5000ms linear infinite;
+}
+#table .cakes .cake:nth-child(9) .fork {
+  -webkit-animation: sting9 10000ms 5000ms linear infinite;
+          animation: sting9 10000ms 5000ms linear infinite;
+}
+@-webkit-keyframes sting9 {
+  0% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(5px);
+  }
+}
+@keyframes sting9 {
+  0% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-119deg) rotateY(112deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(9) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #719871;
+  transform-style: preserve-3d;
+  transform: translateZ(23px);
+}
+#table .cakes .cake:nth-child(9) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #537a53;
+  transform: translateZ(-23px);
+}
+#table .cakes .cake:nth-child(9) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 23px;
+  background: #678e67;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 23px;
+  height: 100%;
+  background: #5d845d;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 23px;
+  background: #678e67;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 23px;
+  height: 100%;
+  background: #5d845d;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #bec8e1;
+  transform-style: preserve-3d;
+  transform: translateZ(17px);
+}
+#table .cakes .cake:nth-child(9) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #a0aac3;
+  transform: translateZ(-17px);
+}
+#table .cakes .cake:nth-child(9) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 17px;
+  background: #b4bed7;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 100%;
+  background: #aab4cd;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 17px;
+  background: #b4bed7;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 17px;
+  height: 100%;
+  background: #aab4cd;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #f5727f;
+  transform-style: preserve-3d;
+  transform: translateZ(13px);
+}
+#table .cakes .cake:nth-child(9) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #d75461;
+  transform: translateZ(-13px);
+}
+#table .cakes .cake:nth-child(9) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 13px;
+  background: #eb6875;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 13px;
+  height: 100%;
+  background: #e15e6b;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 13px;
+  background: #eb6875;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(9) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 13px;
+  height: 100%;
+  background: #e15e6b;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake {
+  transform-style: preserve-3d;
+  transform: translateX(0px) translateZ(1000px);
+}
+#table .cakes .cake .cake_tower {
+  position: absolute;
+  transform-style: preserve-3d;
+  transform: rotateZ(45deg);
+  width: 50px;
+  height: 50px;
+}
+#table .cakes .cake .fork {
+  position: absolute;
+  top: -25px;
+  left: 23px;
+  width: 4px;
+  height: 50px;
+  background: #fff;
+  border-radius: 10px 10px 100% 100%;
+  transform-origin: 50% 100%;
+  transform: rotateX(-90deg) translateX(-2px) translateY(-1000px);
+}
+#table .cakes .cake .fork::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -6px;
+  width: 16px;
+  height: 20px;
+  border-top: 6px solid #fff;
+  border-left: 4px solid #fff;
+  border-right: 4px solid #fff;
+  box-sizing: border-box;
+  border-radius: 50% 50% 30% 30%;
+}
+#table .cakes .cake:nth-child(10) {
+  -webkit-animation: cakeSlide 10000ms 6000ms linear infinite;
+          animation: cakeSlide 10000ms 6000ms linear infinite;
+}
+#table .cakes .cake:nth-child(10) .fork {
+  -webkit-animation: sting10 10000ms 6000ms linear infinite;
+          animation: sting10 10000ms 6000ms linear infinite;
+}
+@-webkit-keyframes sting10 {
+  0% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(5px);
+  }
+}
+@keyframes sting10 {
+  0% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(-1000px);
+  }
+  40% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(-1000px);
+  }
+  55% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(5px);
+  }
+  100% {
+    transform: rotateX(-117deg) rotateY(22deg) translateY(5px);
+  }
+}
+#table .cakes .cake:nth-child(10) .cake_1 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #6eef7e;
+  transform-style: preserve-3d;
+  transform: translateZ(5px);
+}
+#table .cakes .cake:nth-child(10) .cake_1::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #50d160;
+  transform: translateZ(-5px);
+}
+#table .cakes .cake:nth-child(10) .cake_1 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #64e574;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_1 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #5adb6a;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_1 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 5px;
+  background: #64e574;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_1 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 5px;
+  height: 100%;
+  background: #5adb6a;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_2 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #bbcdc5;
+  transform-style: preserve-3d;
+  transform: translateZ(11px);
+}
+#table .cakes .cake:nth-child(10) .cake_2::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #9dafa7;
+  transform: translateZ(-11px);
+}
+#table .cakes .cake:nth-child(10) .cake_2 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 11px;
+  background: #b1c3bb;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_2 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 100%;
+  background: #a7b9b1;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_2 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 11px;
+  background: #b1c3bb;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_2 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 11px;
+  height: 100%;
+  background: #a7b9b1;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_3 {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #8fb2a2;
+  transform-style: preserve-3d;
+  transform: translateZ(6px);
+}
+#table .cakes .cake:nth-child(10) .cake_3::before {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #719484;
+  transform: translateZ(-6px);
+}
+#table .cakes .cake:nth-child(10) .cake_3 .wall_1 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  background: #85a898;
+  bottom: 0;
+  transform-origin: 0 0;
+  transform: translateY(100%) rotateX(-90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_3 .wall_2 {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 100%;
+  background: #7b9e8e;
+  right: 0;
+  transform-origin: 0 0;
+  transform: translateX(100%) rotateY(90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_3 .wall_3 {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 6px;
+  background: #85a898;
+  top: 0;
+  transform-origin: 0 100%;
+  transform: translateY(-100%) rotateX(90deg);
+}
+#table .cakes .cake:nth-child(10) .cake_3 .wall_4 {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 100%;
+  background: #7b9e8e;
+  left: 0;
+  transform-origin: 100% 0;
+  transform: translateX(-100%) rotateY(-90deg);
+}
+
+@-webkit-keyframes dishSlide {
+  0% {
+    transform: translateX(1500px);
+  }
+  100% {
+    transform: translateX(-1500px);
+  }
+}
+
+@keyframes dishSlide {
+  0% {
+    transform: translateX(1500px);
+  }
+  100% {
+    transform: translateX(-1500px);
+  }
+}
+@-webkit-keyframes cakeSlide {
+  0% {
+    transform: translateX(0px) translateZ(1000px);
+  }
+  50% {
+    transform: translateX(0px) translateZ(0px);
+  }
+  100% {
+    transform: translateX(-1500px) translateZ(0px);
+  }
+}
+@keyframes cakeSlide {
+  0% {
+    transform: translateX(0px) translateZ(1000px);
+  }
+  50% {
+    transform: translateX(0px) translateZ(0px);
+  }
+  100% {
+    transform: translateX(-1500px) translateZ(0px);
+  }
+}
+@-webkit-keyframes cameraHorizontal {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+@keyframes cameraHorizontal {
+  0% {
+    transform: rotateZ(0deg);
+  }
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+@-webkit-keyframes cameraVertical {
+  0% {
+    transform: rotateX(20deg);
+  }
+  100% {
+    transform: rotateX(80deg);
+  }
+}
+@keyframes cameraVertical {
+  0% {
+    transform: rotateX(20deg);
+  }
+  100% {
+    transform: rotateX(80deg);
+  }
+}
